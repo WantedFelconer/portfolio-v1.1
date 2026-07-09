@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hobbies and interests of Abdullah Al Noman — programming, Flutter development, AI, gaming, reading, and more." />
+  <meta name="author" content="Abdullah Al Noman" />
+  <title>Hobbies | Abdullah Al Noman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div id="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+  <div id="noise-overlay" aria-hidden="true"></div>
+
+  <nav class="glass-nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">AN</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="hobbies.html" class="nav-link active">Interests</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+          <span class="icon-sun">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </span>
+          <span class="icon-moon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile-overlay" id="navOverlay"></div>
+  </nav>
+
+  <main>
+    <section class="page-section">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-number">01</span>
+          <span class="section-label">Interests</span>
+          <h2 class="section-title">My Hobbies</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-categories">
+          <div class="skill-category reveal">
+            <h3 class="skill-category-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Personal Interests
+            </h3>
+            <div class="skill-items">
+              <div class="skill-item glass-card">
+                <div class="skill-item-info">
+                  <span class="skill-item-name">💻 Programming</span>
+                  <span class="skill-item-level">Building & Learning</span>
+                </div>
+              </div>
+              <div class="skill-item glass-card">
+                <div class="skill-item-info">
+                  <span class="skill-item-name">📱 Flutter Development</span>
+                  <span class="skill-item-level">Cross-platform Apps</span>
+                </div>
+              </div>
+              <div class="skill-item glass-card">
+                <div class="skill-item-info">
+                  <span class="skill-item-name">🤖 Artificial Intelligence</span>
+                  <span class="skill-item-level">Exploring AI & ML</span>
+                </div>
+              </div>
+              <div class="skill-item glass-card">
+                <div class="skill-item-info">
+                  <span class="skill-item-name">🎮 Gaming & Game Dev</span>
+                  <span class="skill-item-level">Unity & C#</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-number">02</span>
+          <span class="section-label">Activities</span>
+          <h2 class="section-title">Extracurricular</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="interests-grid" style="max-width: 700px; margin: 0 auto;">
+          <div class="interest-card glass-card reveal">
+            <h3 class="interest-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Activities
+            </h3>
+            <ul class="interest-list">
+              <li><span class="list-icon">→</span>Competitive Programming</li>
+              <li><span class="list-icon">→</span>Personal Software Projects</li>
+              <li><span class="list-icon">→</span>Learning UI/UX Design</li>
+              <li><span class="list-icon">→</span>Open Source Learning</li>
+              <li><span class="list-icon">→</span>Watching Technology Conferences</li>
+            </ul>
+          </div>
+
+          <div class="interest-card glass-card reveal">
+            <h3 class="interest-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              Favorite Books
+            </h3>
+            <ol class="interest-list numbered">
+              <li><span class="list-num">01</span>Clean Code</li>
+              <li><span class="list-num">02</span>Atomic Habits</li>
+              <li><span class="list-num">03</span>Deep Work</li>
+              <li><span class="list-num">04</span>The Pragmatic Programmer</li>
+              <li><span class="list-num">05</span>Designing Data-Intensive Applications</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-number">03</span>
+          <span class="section-label">Stack</span>
+          <h2 class="section-title">Favorite Technologies</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="table-wrapper glass-card reveal" style="max-width: 700px; margin: 0 auto;">
+          <table class="styled-table">
+            <thead>
+              <tr>
+                <th>Technology</th>
+                <th>Why I Love It</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Flutter</td><td>Fast cross-platform mobile development with excellent UI.</td></tr>
+              <tr><td>Python</td><td>Automation, AI, and scripting made simple.</td></tr>
+              <tr><td>Java</td><td>Strong foundation in Object-Oriented Programming.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-gradient"></div>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">AN</a>
+        <p class="footer-tagline">Computer Science Student &amp; Software Developer</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/wantedfelconer" target="_blank" rel="noopener" class="footer-social-link" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/abdullah-al-noman" target="_blank" rel="noopener" class="footer-social-link" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:emon62224@gmail.com" class="footer-social-link" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+      <div class="footer-info">
+        <p id="location" class="footer-meta"></p>
+        <p id="modified" class="footer-meta"></p>
+        <p class="footer-copy">&copy; 2026 Abdullah Al Noman. Built with care.</p>
+      </div>
+      <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
